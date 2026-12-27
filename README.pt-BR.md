@@ -1,4 +1,4 @@
-<img src="assets/banner-pt.svg" alt="Vinicius Prudencio, engenheiro de software full stack sênior. De 31 para 169 testes em um serviço no trabalho, 87 ms para alocar 50 pedidos a 30 entregadores, 608 testes de back-end no FastMeals e dois segundos lugares em Challenges do FIAP NEXT." width="100%">
+<img src="assets/banner-pt.svg" alt="Vinicius Prudencio, engenheiro de software full stack sênior. De 31 para 169 testes em um serviço no trabalho atual, 87 ms para alocar 50 pedidos a 30 entregadores, 608 testes de back-end no FastMeals e dois segundos lugares em Challenges do FIAP NEXT." width="100%">
 
 # Olá, pessoal 👋
 

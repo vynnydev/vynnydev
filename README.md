@@ -1,4 +1,4 @@
-<img src="assets/banner-en.svg" alt="Vinicius Prudencio, senior full stack software engineer. 31 to 169 tests in a service at work, 87 ms to assign 50 orders to 30 couriers, 608 back-end tests in FastMeals and two second places in FIAP NEXT Challenges." width="100%">
+<img src="assets/banner-en.svg" alt="Vinicius Prudencio, senior full stack software engineer. 31 to 169 tests in a service at my current job, 87 ms to assign 50 orders to 30 couriers, 608 back-end tests in FastMeals and two second places in FIAP NEXT Challenges." width="100%">
 
 # Hello everyone 👋
 
