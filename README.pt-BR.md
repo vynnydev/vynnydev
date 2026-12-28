@@ -1,4 +1,4 @@
-<img src="assets/banner-pt.svg" alt="Vinicius Prudencio, engenheiro de software full stack sênior. De 31 para 169 testes em um serviço no trabalho atual, 87 ms para alocar 50 pedidos a 30 entregadores, 608 testes de back-end no FastMeals e dois segundos lugares em Challenges do FIAP NEXT." width="100%">
+<img src="assets/banner-pt.svg" alt="Vinicius Prudencio, engenheiro de software full stack sênior. De 31 para 169 testes em um serviço no trabalho atual, 87 ms para combinar 50 pedidos e 30 entregadores, 608 testes de back-end no FastMeals e dois segundos lugares em Challenges do FIAP NEXT." width="100%">
 
 # Olá, pessoal 👋
 
@@ -25,7 +25,7 @@ Sou o Vinicius, **engenheiro de software full stack sênior** em São Paulo 🇧
 <p><b>Projeto pessoal</b></p>
 <ul>
 <li>🧩 6 microsserviços e 5 microfrontends</li>
-<li>⚡ Aloca 50 pedidos a 30 entregadores em <a href="https://github.com/vynnydev/fastmeals/blob/improvements/DECISIONS.md">87 ms</a>, com o Algoritmo Húngaro</li>
+<li>⚡ Calcula a melhor combinação entre 50 pedidos e 30 entregadores em <a href="https://github.com/vynnydev/fastmeals/blob/improvements/DECISIONS.md">87 ms</a>, com o Algoritmo Húngaro</li>
 <li>🧪 608 testes de back-end</li>
 <li>☁️ 23 funções Lambda em Terraform</li>
 </ul>

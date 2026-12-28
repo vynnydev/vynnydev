@@ -1,4 +1,4 @@
-<img src="assets/banner-en.svg" alt="Vinicius Prudencio, senior full stack software engineer. 31 to 169 tests in a service at my current job, 87 ms to assign 50 orders to 30 couriers, 608 back-end tests in FastMeals and two second places in FIAP NEXT Challenges." width="100%">
+<img src="assets/banner-en.svg" alt="Vinicius Prudencio, senior full stack software engineer. 31 to 169 tests in a service at my current job, 87 ms to match 50 orders with 30 couriers, 608 back-end tests in FastMeals and two second places in FIAP NEXT Challenges." width="100%">
 
 # Hello everyone 👋
 
@@ -25,7 +25,7 @@ I'm Vinicius, a **senior full stack software engineer** in São Paulo, Brazil �
 <p><b>Personal project</b></p>
 <ul>
 <li>🧩 6 microservices and 5 micro-frontends</li>
-<li>⚡ Assigns 50 orders to 30 couriers in <a href="https://github.com/vynnydev/fastmeals/blob/improvements/DECISIONS.md">87 ms</a>, with the Hungarian algorithm</li>
+<li>⚡ Finds the best match between 50 orders and 30 couriers in <a href="https://github.com/vynnydev/fastmeals/blob/improvements/DECISIONS.md">87 ms</a>, with the Hungarian algorithm</li>
 <li>🧪 608 back-end tests</li>
 <li>☁️ 23 Lambda functions in Terraform</li>
 </ul>
